@@ -1,0 +1,10 @@
+{
+    "compilerOptions": {
+        "rootDir": "cs360_assignment_2/src",
+        "outDir": "dist",
+        "target": "es5",
+        "module": "nodenext",
+        "moduleResolution": "nodenext"
+        
+    }
+}
